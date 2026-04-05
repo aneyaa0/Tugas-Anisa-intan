@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doraemon 🩵</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --blue:#00a0e9;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#e0f7ff,#ffffff);
+  overflow-x:hidden;
+}
+
+/* IDENTITAS */
+.identitas{
+  text-align:center;
+  padding:10px;
+  background:#00a0e9;
+  color:white;
+  font-size:14px;
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  top:70px;
+  width:100%;
+  padding:15px;
+  display:flex;
+  justify-content:center;
+  background:rgba(255,255,255,0.6);
+  backdrop-filter:blur(10px);
+  z-index:1000;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+
+/* DORAEMON */
+.doraemon{
+  width:220px;
+  height:220px;
+  background:#00a0e9;
+  border-radius:50%;
+  position:relative;
+  animation:float 3s infinite;
+  cursor:pointer;
+}
+
+.face{
+  width:170px;
+  height:170px;
+  background:white;
+  border-radius:50%;
+  position:absolute;
+  top:25px;
+  left:50%;
+  transform:translateX(-50%);
+}
+
+.eye{
+  width:40px;
+  height:45px;
+  background:white;
+  border-radius:50%;
+  border:2px solid black;
+  position:absolute;
+  top:35px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.left{ left:55px;}
+.right{ right:55px;}
+
+.pupil{
+  width:12px;
+  height:12px;
+  background:black;
+  border-radius:50%;
+}
+
+.nose{
+  width:22px;
+  height:22px;
+  background:red;
+  border-radius:50%;
+  position:absolute;
+  top:85px;
+  left:50%;
+  transform:translateX(-50%);
+}
+
+.line{
+  width:2px;
+  height:40px;
+  background:black;
+  position:absolute;
+  top:105px;
+  left:50%;
+  transform:translateX(-50%);
+}
+
+.mouth{
+  width:100px;
+  height:60px;
+  border-bottom:3px solid black;
+  border-radius:50%;
+  position:absolute;
+  bottom:35px;
+  left:50%;
+  transform:translateX(-50%);
+}
+
+.whisker{
+  width:50px;
+  height:2px;
+  background:black;
+  position:absolute;
+}
+
+.left.top{ top:90px; left:10px;}
+.left.mid{ top:110px; left:10px;}
+.left.bot{ top:130px; left:10px;}
+
+.right.top{ top:90px; right:10px;}
+.right.mid{ top:110px; right:10px;}
+.right.bot{ top:130px; right:10px;}
+
+.collar{
+  width:140px;
+  height:15px;
+  background:red;
+  position:absolute;
+  bottom:20px;
+  left:50%;
+  transform:translateX(-50%);
+}
+
+.bell{
+  width:25px;
+  height:25px;
+  background:gold;
+  border-radius:50%;
+  position:absolute;
+  bottom:5px;
+  left:50%;
+  transform:translateX(-50%);
+}
+
+@keyframes float{
+  0%{transform:translateY(0);}
+  50%{transform:translateY(-10px);}
+  100%{transform:translateY(0);}
+}
+
+/* SECTION */
+.section{
+  padding:80px 20px;
+  max-width:800px;
+  margin:auto;
+  text-align:center;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:rgba(255,255,255,0.9);
+  padding:20px;
+  border-radius:15px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 20px rgba(0,160,233,0.4);
+}
+
+/* FADE */
+.fade{
+  opacity:0;
+  transform:translateY(40px);
+  transition:0.8s;
+}
+.fade.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="identitas">
+Nama : Anisa Intan Nur'aeni <br>
+Kelas : XI RPL 2 <br>
+Tugas Mapil : Pak Dimas
+</div>
+
+<nav>
+<h2>Doraemon 🩵</h2>
+</nav>
+
+<section class="hero">
+<div class="doraemon" id="doraemon">
+<div class="face"></div>
+<div class="eye left"><div class="pupil"></div></div>
+<div class="eye right"><div class="pupil"></div></div>
+<div class="nose"></div>
+<div class="line"></div>
+<div class="mouth"></div>
+<div class="whisker left top"></div>
+<div class="whisker left mid"></div>
+<div class="whisker left bot"></div>
+<div class="whisker right top"></div>
+<div class="whisker right mid"></div>
+<div class="whisker right bot"></div>
+<div class="collar"></div>
+<div class="bell"></div>
+</div>
+<h1>Doraemon 🩵</h1>
+</section>
+
+<section class="section">
+<h2>Tentang Doraemon</h2>
+<p>Doraemon adalah robot kucing dari masa depan yang diciptakan oleh Fujiko F. Fujio.
+    Ia datang untuk membantu Nobita agar memiliki masa depan yang lebih baik.
+  </p>
+  <p>
+    Dengan kantong ajaibnya, Doraemon memiliki berbagai alat canggih seperti pintu ke mana saja,
+    mesin waktu, dan alat unik lainnya.
+  </p>
+</section>
+
+<section class="section">
+  <h2>Keunikan Doraemon ✨</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Kantong Ajaib 🎒</h3>
+      <p>Berisi alat masa depan yang luar biasa.</p>
+    </div>
+    <div class="card">
+      <h3>Baik Hati 🩵</h3>
+      <p>Selalu membantu Nobita.</p>
+    </div>
+    <div class="card">
+      <h3>Ikonik 😆</h3>
+      <p>Karakter terkenal di seluruh dunia.</p>
+    </div>
+  </div>
+</section>
+<!-- MUSIC SPOTIFY -->
+<section id="music" class="section fade">
+<div class="card">
+<h2>Music 🎶</h2>
+
+<iframe style="border-radius:12px"
+src="https://open.spotify.com/embed/playlist/3UGOaG1QcZDNNlDcJ3wziW"
+width="100%" height="380"
+frameborder="0"
+allow="autoplay; clipboard-write; encrypted-media">
+</iframe>
+
+</div>
+</section>
+
+<footer>Doraemon🩵</footer>
+
+<script>
+document.getElementById("doraemon").onclick=()=>{
+alert("Halo! Aku Doraemon 🩵");
+};
+
+function playMusic(){
+document.getElementById("musicYT").src += "&autoplay=1";
+}
+
+// fade scroll
+const faders=document.querySelectorAll(".fade");
+window.addEventListener("scroll",()=>{
+faders.forEach(el=>{
+if(el.getBoundingClientRect().top < window.innerHeight-100){
+el.classList.add("show");
+}
+});
+});
+</script>
+
+</body>
+</html>
